@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Users\hzy\Desktop\MyDemo\performance-monitor-sdk\.cxx\Debug\102m6b6w\x86_64'
+ninja: no work to do.
